@@ -5,7 +5,8 @@ import '../styles/global.css';
 interface Props {
   title: string;
   description: string;
-  canonicalPath: string;
+  canonicalPath?: string;
+  noindex?: boolean;
   type?: 'website' | 'article';
   publishedTime?: Date;
 }
@@ -14,10 +15,11 @@ const {
   title,
   description,
   canonicalPath,
+  noindex = false,
   type = 'website',
   publishedTime,
 } = Astro.props;
-const canonical = new URL(canonicalPath, Astro.site);
+const canonical = canonicalPath ? new URL(canonicalPath, Astro.site) : undefined;
 const socialImage = new URL('/social.png', Astro.site);
 ---
 
@@ -28,7 +30,8 @@ const socialImage = new URL('/social.png', Astro.site);
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
+    {canonical && <link rel="canonical" href={canonical} />}
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="preload" href={manrope} as="font" type="font/woff2" crossorigin />
     <meta name="color-scheme" content="light dark" />
@@ -39,7 +42,7 @@ const socialImage = new URL('/social.png', Astro.site);
     <meta property="og:site_name" content="Chris Compiles" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
-    <meta property="og:url" content={canonical} />
+    {canonical && <meta property="og:url" content={canonical} />}
     <meta property="og:image" content={socialImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
