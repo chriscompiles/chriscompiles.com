@@ -22,6 +22,7 @@
   --experiment-bg: #ede7ef;
   --writing: #4e6879;
   --writing-bg: #e5ebef;
+  --code-bg: #fbfcf9;
   --mono: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
   font-family: 'Manrope', system-ui, sans-serif;
   font-synthesis: none;
@@ -45,6 +46,7 @@
     --experiment-bg: #332b39;
     --writing: #adcadb;
     --writing-bg: #29353d;
+    --code-bg: #222a22;
   }
 }
 
@@ -146,7 +148,11 @@ h2 { font-size: 1.0625rem; font-weight: 700; line-height: 1.5; letter-spacing: -
 .article-body blockquote { padding-left: 1.2em; border-left: 2px solid var(--accent); color: var(--muted); }
 .article-body code { font: 0.9em/1.7 var(--mono); }
 .article-body :not(pre) > code { padding: 0.15em 0.35em; border-radius: 3px; background: var(--hover); }
-.article-body pre { overflow-x: auto; padding: 1.1rem 1.2rem; border: 1px solid var(--line); border-radius: 4px; background: var(--hover); }
+.article-body pre { overflow-x: auto; padding: 1.1rem 1.2rem; border: 1px solid var(--line); border-radius: 4px; background: var(--code-bg); }
+.astro-code, .astro-code span { color: var(--shiki-light); }
+@media (prefers-color-scheme: dark) {
+  .astro-code, .astro-code span { color: var(--shiki-dark); }
+}
 .article-body hr { margin-block: 2.5em; border: 0; border-top: 1px solid var(--line); }
 .site-footer { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 27px 32px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.6875rem; line-height: 1.7; }
 .footer-separator { margin-inline: 9px; }
