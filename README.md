@@ -62,7 +62,7 @@ draft: true
 
 The social image is a checked-in 1200 × 630 PNG. Its editable source is `design/social.html`; after installing dependencies, open that file in a browser and capture its 1200 × 630 viewport to update `public/social.png`. It is a design asset, not an additional site page.
 
-Over Coffee links to its public landing page. The archived PulseWatch entry links to its retrospective in Thoughts. AthleteAsk is shelved and has no project link. Well Built has no public URL.
+Over Coffee links to its public landing page. The archived PulseWatch entry links to its retrospective in Thoughts. AthleteAsk is shelved and has no project link.
 
 ## Verification
 
