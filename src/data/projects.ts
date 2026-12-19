@@ -20,11 +20,6 @@ export const projects: Project[] = [
     url: 'https://didntship.lol/',
   },
   {
-    name: 'Well Built',
-    description: 'An idea taking shape. More when there’s more to say.',
-    status: 'BUILDING',
-  },
-  {
     name: 'A novel, in progress',
     description: 'Fiction exploring consciousness, AI and human survival. One draft at a time.',
     status: 'WRITING',
