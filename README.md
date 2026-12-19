@@ -36,6 +36,7 @@ The build produces static HTML plus CSS, the font and public assets. No server, 
 - `src/pages/index.astro`: homepage introduction, projects and About copy.
 - `src/content/novel.md`: the novel page's heading, introduction (also used for metadata) and supporting copy at `/novel/`. This file is separate from the Thoughts feed.
 - `src/layouts/SiteLayout.astro`: shared navigation, footer and document metadata.
+- `src/pages/404.astro`: the not-found page, built as `404.html` and marked `noindex`. It is excluded from the sitemap.
 - `src/styles/global.css`: layout, typography and theme colours. Dark mode follows the system preference with CSS; there is no toggle or stored preference.
 - `public/`: favicon, social image and robots.txt. The Astro sitemap integration generates `sitemap-index.xml` and `sitemap-0.xml` during the build.
 

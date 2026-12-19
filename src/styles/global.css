@@ -128,6 +128,11 @@ h2 { font-size: 1.0625rem; font-weight: 700; line-height: 1.5; letter-spacing: -
 .writing-empty { margin-top: 68px; padding-block: 30px; border-block: 1px solid var(--line); color: var(--muted); font-size: 0.9375rem; line-height: 1.8; }
 .novel-body { margin-top: 68px; padding-top: 30px; border-top: 1px solid var(--line); }
 .novel-body p { margin-top: 20px; max-width: 680px; color: var(--muted); font-size: 0.9375rem; line-height: 1.85; }
+.not-found-links { margin: 68px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.not-found-links li { border-bottom: 1px solid var(--line); }
+.not-found-links a { display: flex; align-items: center; gap: 12px; min-height: 44px; padding-block: 20px; font-size: 1.0625rem; font-weight: 700; letter-spacing: -0.025em; }
+.not-found-links a span { color: var(--accent); font-weight: 500; }
+.not-found-links a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
 
 .article-page { width: min(100%, 720px); margin-inline: auto; padding-block: 55px 100px; }
 .writing-back { display: inline-flex; align-items: center; gap: 9px; min-height: 44px; color: var(--muted); font-size: 0.8125rem; font-weight: 600; }
@@ -183,7 +188,7 @@ h2 { font-size: 1.0625rem; font-weight: 700; line-height: 1.5; letter-spacing: -
   nav a { font-size: 0.75rem; }
   .hero { padding-block: 58px 58px; }
   .writing-page { padding-block: 55px 68px; }
-  .writing-list, .writing-empty, .novel-body { margin-top: 50px; }
+  .writing-list, .writing-empty, .novel-body, .not-found-links { margin-top: 50px; }
   .article-page { padding-block: 34px 68px; }
   .article-header { padding-block: 34px 36px; }
   .article-body { padding-top: 36px; font-size: 0.9375rem; }

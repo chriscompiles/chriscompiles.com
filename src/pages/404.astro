@@ -1,0 +1,21 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+
+const title = 'Page not found — Chris Compiles';
+const description = 'This page doesn’t exist. It may have moved, or the link may be out of date.';
+---
+
+<SiteLayout title={title} description={description} noindex>
+  <main id="main" class="writing-page" tabindex="-1">
+    <header class="writing-header">
+      <p class="eyebrow"><span class="small-rule" aria-hidden="true"></span> 404</p>
+      <h1>This page didn’t compile.</h1>
+      <p>It may have moved, or the link may be out of date.</p>
+    </header>
+
+    <ul class="not-found-links">
+      <li><a href="/#projects">See the projects<span aria-hidden="true">→</span></a></li>
+      <li><a href="/writing/">Read the thoughts<span aria-hidden="true">→</span></a></li>
+    </ul>
+  </main>
+</SiteLayout>
