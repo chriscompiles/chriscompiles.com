@@ -9,14 +9,14 @@ export type Project = {
 export const projects: Project[] = [
   {
     name: 'Over Coffee',
-    description: 'A small, thoughtfully curated iPhone app for your coffee break. I’m testing the first edition, which pairs the Collatz conjecture with Epictetus, and writing the next.',
+    description: 'A small, thoughtfully curated iPhone app for your coffee break. I’ve written the first two editions, the next two are scheduled for January, and I’m getting the app ready for the App Store.',
     status: 'BUILDING',
     url: 'https://overcoffee.dev/',
   },
   {
     name: 'Didn’t Ship',
-    description: 'A playful experiment. The name may turn out to be accurate.',
-    status: 'EXPERIMENT',
+    description: 'A wall of confessions for side projects that made $0. A dollar buys yours a place on it. Despite the name, it shipped.',
+    status: 'LIVE',
     url: 'https://didntship.lol/',
   },
   {
